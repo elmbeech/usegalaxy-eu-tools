@@ -77,13 +77,14 @@ tools:
 - name: image_learner
   owner: goeckslab
   revisions:
+  - 1f011ead749c
   - 328ff3a13078
   - a2e4242653ec
   tool_panel_section_label: Machine Learning
 - name: tabular_learner
   owner: goeckslab
   revisions:
-  - 06ef6f6ebfb1
+  - 2c0dae52bcca
   - '310868974972'
   tool_panel_section_label: Machine Learning
 - name: multimodal_learner
