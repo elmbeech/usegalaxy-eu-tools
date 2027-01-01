@@ -73,11 +73,19 @@ tools:
     owner: iuc
     tool_panel_section_label: Annotation
 
+  - name: bionym
+    owner: iuc
+    tool_panel_section_label: Annotation
+
   - name: biotradis
     owner: iuc
     tool_panel_section_label: Annotation
 
   - name: busco
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: clinker
     owner: iuc
     tool_panel_section_label: Annotation
 
@@ -177,6 +185,14 @@ tools:
   - name: data_manager_build_coreprofiler
     owner: iuc
 
+  - name: dotmatch_crispr_count
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: dnaapler
+    owner: iuc
+    tool_panel_section_label: Annotation
+
   - name: drhip
     owner: iuc
     tool_panel_section_label: Annotation
@@ -218,6 +234,10 @@ tools:
     owner: iuc
     tool_panel_section_label: Annotation
 
+  - name: fair_bioheaders_metadata
+    owner: iuc
+    tool_panel_section_label: Annotation
+
   - name: fargene
     owner: iuc
     tool_panel_section_label: Annotation
@@ -243,6 +263,14 @@ tools:
     tool_panel_section_label: Annotation
 
   - name: flavotyper
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: foldmason_msa2lddt
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: foldmason_easy_msa
     owner: iuc
     tool_panel_section_label: Annotation
 
@@ -302,11 +330,35 @@ tools:
     owner: iuc
     tool_panel_section_label: Annotation
 
+  - name: haplotype_window_sheet
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: haplotype_window_caller
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: haplotype_pyeuk
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: haplotype_derive_panel
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: haplotype_define_windows
+    owner: iuc
+    tool_panel_section_label: Annotation
+
   - name: hicap
     owner: iuc
     tool_panel_section_label: Annotation
 
   - name: hicstuff_pipeline
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: lc_classify
     owner: iuc
     tool_panel_section_label: Annotation
 
@@ -342,6 +394,14 @@ tools:
     owner: iuc
     tool_panel_section_label: Annotation
 
+  - name: primer3
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: pretext_to_asm
+    owner: iuc
+    tool_panel_section_label: Annotation
+
   - name: psauron
     owner: iuc
     tool_panel_section_label: Annotation
@@ -350,7 +410,27 @@ tools:
     owner: iuc
     tool_panel_section_label: Annotation
 
+  - name: pyeuk_report
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: pyeuk_process_ont
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: pyeuk_generate_sheet
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: pyeuk_eukaryotyping
+    owner: iuc
+    tool_panel_section_label: Annotation
+
   - name: rmlst_cli
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: serovar_detector
     owner: iuc
     tool_panel_section_label: Annotation
 
@@ -369,6 +449,14 @@ tools:
   - name: mtnucratio
     owner: iuc
     tool_panel_section_label: "FASTQ Quality Control"
+
+  - name: sincei_scexportsignal
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: sincei_sccountqc
+    owner: iuc
+    tool_panel_section_label: Annotation
 
   - name: sourmash_tax_summarize
     owner: iuc
@@ -425,6 +513,10 @@ tools:
   - name: sourmash_compare
     owner: iuc
     tool_panel_section_label: Metagenomic Analysis
+
+  - name: staphsum
+    owner: iuc
+    tool_panel_section_label: Annotation
 
   - name: taffy_view
     owner: iuc
@@ -830,7 +922,23 @@ tools:
     owner: iuc
     tool_panel_section_label: Annotation
 
+  - name: ucsc_lavtopsl
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: ucsc_chainstitchid
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: ucsc_chainmergesort
+    owner: iuc
+    tool_panel_section_label: Annotation
+
   - name: ucsc_maffilter
+    owner: iuc
+    tool_panel_section_label: Annotation
+
+  - name: vg_autoindex
     owner: iuc
     tool_panel_section_label: Annotation
 
@@ -1453,6 +1561,18 @@ tools:
     owner: iuc
     tool_panel_section_label: Convert Formats
 
+  - name: ucsc_genepredtobed
+    owner: iuc
+    tool_panel_section_label: Convert Formats
+
+  - name: ucsc_fatotwobit
+    owner: iuc
+    tool_panel_section_label: Convert Formats
+
+  - name: ucsc_bedtobigbed
+    owner: iuc
+    tool_panel_section_label: Convert Formats
+
   - name: ucsc_maftoaxt
     owner: iuc
     tool_panel_section_label: Convert Formats
@@ -1912,6 +2032,10 @@ tools:
     tool_panel_section_label: FASTA/FASTQ
 
   - name: qfilt
+    owner: iuc
+    tool_panel_section_label: FASTA/FASTQ
+
+  - name: seqfu_stats
     owner: iuc
     tool_panel_section_label: FASTA/FASTQ
 
@@ -2994,11 +3118,39 @@ tools:
     owner: iuc
     tool_panel_section_label: Metagenomic Analysis
 
+  - name: myloasm
+    owner: iuc
+    tool_panel_section_label: Metagenomic Analysis
+
   - name: name2taxid
     owner: iuc
     tool_panel_section_label: Metagenomic Analysis
 
+  - name: perseus_filter
+    owner: iuc
+    tool_panel_section_label: Metagenomic Analysis
+
+  - name: perseus_extract
+    owner: iuc
+    tool_panel_section_label: Metagenomic Analysis
+
   - name: samestr
+    owner: iuc
+    tool_panel_section_label: Metagenomic Analysis
+
+  - name: savont_sintax
+    owner: iuc
+    tool_panel_section_label: Metagenomic Analysis
+
+  - name: savont_export
+    owner: iuc
+    tool_panel_section_label: Metagenomic Analysis
+
+  - name: savont_classify
+    owner: iuc
+    tool_panel_section_label: Metagenomic Analysis
+
+  - name: savont_asv
     owner: iuc
     tool_panel_section_label: Metagenomic Analysis
 
@@ -5121,6 +5273,10 @@ tools:
     tool_panel_section_label: Operate on Genomic Intervals
 
 # OTHER TOOLS
+  - name: molsig
+    owner: iuc
+    tool_panel_section_label: Other Tools
+
   - name: packaged_annotation_loader
     owner: iuc
     tool_panel_section_label: Other Tools
@@ -5381,6 +5537,10 @@ tools:
     owner: iuc
     tool_panel_section_label: Phylogenetics
 
+  - name: epa_ng
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
   - name: fastreer_dist2tree
     owner: iuc
     tool_panel_section_label: Phylogenetics
@@ -5402,6 +5562,94 @@ tools:
     tool_panel_section_label: Phylogenetics
 
   - name: hybpiper
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
+  - name: hyphy3_walrus
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
+  - name: hyphy3_slac
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
+  - name: hyphy3_relax
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
+  - name: hyphy3_prime
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
+  - name: hyphy3_meme
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
+  - name: hyphy3_jointalign
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
+  - name: hyphy3_gard
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
+  - name: hyphy3_fubar
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
+  - name: hyphy3_fel
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
+  - name: hyphy3_dfel
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
+  - name: hyphy3_cfel
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
+  - name: hyphy3_busted
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
+  - name: hyphy3_absrel
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
+  - name: hyphaeon_temporal
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
+  - name: hyphaeon_splits
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
+  - name: hyphaeon_phenotype
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
+  - name: hyphaeon_meme
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
+  - name: hyphaeon_list_models
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
+  - name: hyphaeon_filter
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
+  - name: hyphaeon_epistasis
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
+  - name: hyphaeon_dms
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
+  - name: hyphaeon_disease
     owner: iuc
     tool_panel_section_label: Phylogenetics
 
@@ -5538,6 +5786,10 @@ tools:
     tool_panel_section_label: Phylogenetics
 
   - name: read2tree
+    owner: iuc
+    tool_panel_section_label: Phylogenetics
+
+  - name: rhizaeon
     owner: iuc
     tool_panel_section_label: Phylogenetics
 
@@ -5729,6 +5981,10 @@ tools:
     owner: iuc
     tool_panel_section_label: RNA Analysis
 
+  - name: bambu
+    owner: iuc
+    tool_panel_section_label: RNA Analysis
+
   - name: barrnap
     owner: iuc
     tool_panel_section_label: RNA Analysis
@@ -5770,6 +6026,10 @@ tools:
     tool_panel_section_label: RNA Analysis
 
   - name: circexplorer2
+    owner: iuc
+    tool_panel_section_label: RNA Analysis
+
+  - name: cpc2
     owner: iuc
     tool_panel_section_label: RNA Analysis
 
@@ -5924,6 +6184,10 @@ tools:
   - name: rnaquast
     owner: iuc
     tool_panel_section_label: Assembly
+
+  - name: rsem
+    owner: iuc
+    tool_panel_section_label: RNA Analysis
 
   - name: rseqc
     owner: nilesh
@@ -6412,13 +6676,57 @@ tools:
     owner: iuc
     tool_panel_section_label: Spatial Omics
 
+  - name: tissue
+    owner: iuc
+    tool_panel_section_label: Spatial Omics
+
 # SINGLE-CELL
 
   - name: cosg
     owner: iuc
     tool_panel_section_label: Single-cell
 
+  - name: scdblfinder
+    owner: iuc
+    tool_panel_section_label: Single-cell
+
+  - name: sccellfie_plotting
+    owner: iuc
+    tool_panel_section_label: Single-cell
+
+  - name: sccellfie_pipeline
+    owner: iuc
+    tool_panel_section_label: Single-cell
+
+  - name: sccellfie_analysis
+    owner: iuc
+    tool_panel_section_label: Single-cell
+
+  - name: sainsc_preprocess
+    owner: iuc
+    tool_panel_section_label: Single-cell
+
+  - name: sainsc_plot
+    owner: iuc
+    tool_panel_section_label: Single-cell
+
+  - name: sainsc_io
+    owner: iuc
+    tool_panel_section_label: Single-cell
+
+  - name: sainsc_celltype
+    owner: iuc
+    tool_panel_section_label: Single-cell
+
   - name: sceasy_convert
+    owner: iuc
+    tool_panel_section_label: Single-cell
+
+  - name: scvi_spatial
+    owner: iuc
+    tool_panel_section_label: Single-cell
+
+  - name: scvi_integrate
     owner: iuc
     tool_panel_section_label: Single-cell
 
@@ -6758,6 +7066,14 @@ tools:
     owner: devteam
     tool_panel_section_label: Statistics
 
+  - name: mic_50_90_reporting
+    owner: iuc
+    tool_panel_section_label: Statistics
+
+  - name: mic_50_90_distribution
+    owner: iuc
+    tool_panel_section_label: Statistics
+
   - name: mine
     owner: devteam
     tool_panel_section_label: Statistics
@@ -6801,6 +7117,14 @@ tools:
     owner: iuc
     tool_panel_section_label: Text Manipulation
 
+  - name: compare_param_value
+    owner: iuc
+    tool_panel_section_label: Text Manipulation
+
+  - name: combine_boolean_params
+    owner: iuc
+    tool_panel_section_label: Text Manipulation
+
   - name: dos2unix
     owner: iuc
     tool_panel_section_label: Text Manipulation
@@ -6831,6 +7155,10 @@ tools:
 
   - name: intersect
     owner: devteam
+    tool_panel_section_label: Text Manipulation
+
+  - name: invert_boolean_param
+    owner: iuc
     tool_panel_section_label: Text Manipulation
 
   - name: join
@@ -7424,6 +7752,10 @@ tools:
     owner: iuc
     tool_panel_section_label: Variant Calling
 
+  - name: pileupcaller
+    owner: iuc
+    tool_panel_section_label: Variant Calling
+
   - name: plink
     owner: iuc
     tool_panel_section_label: Variant Calling
@@ -7489,6 +7821,14 @@ tools:
     tool_panel_section_label: Variant Calling
 
   - name: structureharvester
+    owner: iuc
+    tool_panel_section_label: Variant Calling
+
+  - name: tiddit_sv
+    owner: iuc
+    tool_panel_section_label: Variant Calling
+
+  - name: tiddit_cov
     owner: iuc
     tool_panel_section_label: Variant Calling
 
@@ -7804,6 +8144,9 @@ tools:
   - name: data_manager_diamond_database_builder
     owner: iuc
 
+  - name: data_manager_ete3_taxonomy
+    owner: iuc
+
   - name: data_manager_fetch_refseq
     owner: iuc
 
@@ -7870,6 +8213,12 @@ tools:
   - name: data_manager_metaphlan_database_downloader
     owner: iuc
 
+  - name: data_manager_molecule_signature
+    owner: iuc
+
+  - name: data_manager_minibwa_index_builder
+    owner: iuc
+
   - name: data_manager_ncbi_taxonomy_sqlite
     owner: iuc
 
@@ -7897,7 +8246,13 @@ tools:
   - name: data_manager_primer_scheme_bedfiles
     owner: iuc
 
+  - name: data_manager_repeatmasker
+    owner: iuc
+
   - name: data_manager_samestr
+    owner: iuc
+
+  - name: data_manager_savont_dbs
     owner: iuc
 
   - name: data_manager_selection_background
@@ -7910,6 +8265,12 @@ tools:
     owner: devteam
 
   - name: data_manager_semibin
+    owner: iuc
+
+  - name: data_manager_stanza_models
+    owner: iuc
+
+  - name: data_manager_spacy_models
     owner: iuc
 
   - name: data_manager_transvar_annotations
